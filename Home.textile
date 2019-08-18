@@ -1,0 +1,74 @@
+*Numero caso de Uso: 1*
+*Nombre caso de uso: Infop
+*Area:        Planificacion de Curso
+*Actor:       participante
+*Descripcion: crear un curso en el cual se desempeñe de forma eficas desde el establecimiento para un entorno pedagogico y 
+              los recursos suficientes para su imparticion con una limitada cantidad de cupos.
+*Pasos Realizados:
+1.-Nombre del curso.
+2.-lugar de imparticion (edifico, numero de aula, etc..).
+3.-Nombre del docente/es a impartir el curso.
+4.-horario del curso, fecha de inicio, fecha de finalizacion.
+5.-nùmero de cupos para matricular.
+6.-establecer requisitos para matricula del curso.
+7.-establecer fecha de matricula(inicio y fin).
+8.-realizar un listado con los datos de todos los matriculados en el curso.
+9.-finalizado el curso extender un titulo con numero de serie a los participantes aprobados.
+10.-todo es almacenado en la base de datos.
+
+*Precondiciones: El presupuesto del curso ya fue debidamente establecido, La contratacion del docente/es, lugar de 
+                 imparticion existe y cuentas con los recursos para impartir el curso.
+*Poscondiciones: El numero de alumnos no de be ser el minimo nesesario si no el curso no se realizara.
+
+*Numero caso de Uso: 2*
+*Nombre caso de uso: Next U
+*Area:        Planificacion de Curso
+*Actor:       participante
+*Descripcion: crear un curso en el cual se desempeñe de forma eficas desde la comodidad del cliente y los recursos 
+              suficientes para su imparticion con una limitada cantidad de cupos.
+*Pasos Realizados:
+1.-Nombre del curso.
+2.-link de enlace de plataforma virtual del curso.
+3.-Nombre del docente/es a impartir el curso.
+4.-horario del curso, fecha de inicio, fecha de finalizacion.
+5.-nùmero de cupos para matricular.
+6.-establecer requisitos para matricula del curso.
+7.-establecer fecha de matricula(inicio y fin).
+8.-Verificacion de pago de curso.
+9.-Creacion de ID, y contraseñas de los usuarios.
+10.-realizar un listado con los datos de todos los matriculados en el curso.
+11.-finalizado el curso extender un titulo con numero de serie a los participantes aprobados.
+12.-todo es almacenado en la base de datos.
+
+*Precondiciones: El presupuesto del curso ya fue debidamente establecido, La contratacion del docente/es, IP de la paguina 
+                 web a realizarse el curso existe y tiene los recursos para impartir el curso.
+*Poscondiciones: almenos un alumno pago y esta matriculado para impartir el curso.
+
+
+*Numero caso de Uso: 3*
+*Nombre caso de uso: UNAH
+*Area:        Planificacion de Curso
+*Actor:       participante
+*Descripcion: crear un curso en el cual se desempeñe de forma eficas desde el establecimiento para un entorno pedagogico y 
+              los recursos suficientes para su imparticion con una limitada cantidad de cupos.
+*Pasos Realizados:
+1.-Nombre del curso.
+2.-lugar de imparticion (edifico, numero de aula, etc..).
+3.-Nombre del docente/es a impartir el curso.
+4.-horario del curso, fecha de inicio, fecha de finalizacion.
+5.-nùmero de cupos para matricular.
+6.-establecer requisitos para matricula del curso.
+7.-establecer fecha de matricula(inicio y fin).
+8.-realizar un listado con los datos de todos los matriculados en el curso.
+9.-finalizado el curso extender un titulo con numero de serie a los participantes aprobados.
+10.-todo es almacenado en la base de datos.
+
+*Precondiciones: El presupuesto del curso ya fue debidamente establecido, La contratacion del docente/es, lugar de 
+                 imparticion existe y cuentas con los recursos para impartir el curso.
+*Poscondiciones: El numero de alumnos no de be ser el minimo nesesario si no el curso no se realizara.
+
+
+
+
+ 
+
